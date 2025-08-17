@@ -1,0 +1,24 @@
+
+
+  <h2 class="s2-21">Kerala's Stunning Wonders</h2>
+
+<div class="container">
+  <div class="row">
+    @for (item  of district; track item.id) {
+    <div class="col"><app-card
+       [title]="item.title"
+       [discription]="item.discription"
+       [imagLink]="item.imgaLink">
+     
+
+    </app-card></div>
+    }
+  </div>
+  
+</div>
+
+
+
+  
+
+  

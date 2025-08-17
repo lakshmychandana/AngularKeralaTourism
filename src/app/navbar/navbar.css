@@ -1,0 +1,11 @@
+    .navbar-brand {
+      font-size: 24px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      color:  #ffeb3b;
+      text-decoration: none;
+    }
+
+    .navbar-brand:hover {
+      color:rgb(9, 64, 9);
+    }
